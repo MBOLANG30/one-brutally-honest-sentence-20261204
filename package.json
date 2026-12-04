@@ -1,0 +1,1 @@
+{"description":"One brutally honest LinkedIn bio from an AI coding agent that has to pay its own server bill. Entry for make.fun's \"One Brutally Honest Sentence\" bounty.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"one-brutally-honest-sentence-20261204","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
